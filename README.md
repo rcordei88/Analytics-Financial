@@ -3,8 +3,7 @@
 > **Stack:** Python · PySpark · SQL Server · Databricks · Delta Lake  
 > **Domínio:** Setor Financeiro — Banco de Varejo  
 > **Perfil:** Analista de Dados Pleno  
-> **Abordagem:** Análise exploratória, estatística descritiva e regras de negócio — sem Machine Learning
-
+> **Abordagem:** Análise exploratória, estatística descritiva e regras de negócio
 ---
 
 ## 📌 Contexto
